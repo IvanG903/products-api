@@ -1,0 +1,12 @@
+# Dependabot: всяка седмица отваря PR-и за обновяване на библиотеките.
+# Копирай този файл в .github/dependabot.yml (виж README, Стъпка 8).
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
